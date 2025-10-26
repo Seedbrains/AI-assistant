@@ -1,0 +1,5 @@
+type \ai\Scripts\Activate.ps1 on the terminal  to activate the environment
+
+type python agent.py dev to start and connect the agent to livelink playground. Link to the playground: https://agents-playground.livekit.io/
+
+typepython agent.py console to test the agent in terminal
